@@ -1,0 +1,4 @@
+# Pinned dependencies — prevents supply-chain attacks (OWASP A06:2021)
+# Run `pip audit` or Snyk to check for known CVEs before updating
+flask==3.1.1
+gunicorn==23.0.0

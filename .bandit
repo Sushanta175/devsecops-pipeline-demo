@@ -1,0 +1,8 @@
+# Bandit SAST configuration
+# https://bandit.readthedocs.io/
+
+[bandit]
+# Skip assert warnings in test files (B101: assert_used)
+skips = ["B101"]
+exclude_dirs = ["tests", ".venv", "venv", "__pycache__"]
+targets = ["app"]

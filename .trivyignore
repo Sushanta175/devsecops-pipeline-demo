@@ -1,0 +1,15 @@
+# =============================================================================
+# Trivy Ignore File — Accepted Risk CVEs
+# =============================================================================
+# Format: CVE-YYYY-XXXXX
+# Each entry MUST have a justification comment, acceptance date, and owner.
+#
+# Example entries (uncomment and replace when accepting real CVEs):
+#
+# CVE-2023-44487  # Accepted: HTTP/2 rapid reset — mitigated by rate limiting at LB level. 2025-01-15. Owner: @sushanta
+# CVE-2023-45853  # Accepted: zlib 1.3 vulnerability — no direct exposure in our app. 2025-02-01. Owner: @sushanta
+#
+# =============================================================================
+# POLICY: All accepted risks must be reviewed quarterly.
+# Next review date: [INSERT DATE]
+# =============================================================================
